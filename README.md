@@ -6,6 +6,7 @@ I use Godot's programming language, Gdscript for my Godot projects.
 ## What I'm currently working on :
 
 ### An autobattler game made in Godot
+https://github.com/Kennro03/arena-game-project
 
 <img width="303" height="193" alt="image" src="https://github.com/user-attachments/assets/9a9c47f7-7483-457d-9a93-9b06bcf44149" />
 <img width="253" height="193" alt="image" src="https://github.com/user-attachments/assets/2622b517-3a76-435d-8f7a-02919951013d" />
@@ -19,6 +20,8 @@ I use Godot's programming language, Gdscript for my Godot projects.
 
 ## A few things I've worked on before : 
 ### Small test project that has a working mirror I made in Godot
+https://github.com/Kennro03/mirrortest
+
 <img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/1d4f06b0-ac6a-4e7e-8a55-0b5799caa44f" />
 <img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/a7983433-6f88-4dd8-8e4c-949763e0f9f8" />
 
@@ -32,6 +35,8 @@ I use Godot's programming language, Gdscript for my Godot projects.
 
 
 ### A particle interactions simulator made in javascript 
+https://github.com/Kennro03/LiveGame
+
 A basic simulation that simulates particles that push/pull of particles of other colors differently, all of which can be set or randomized
 <img width="1857" height="870" alt="image" src="https://github.com/user-attachments/assets/2eea18b9-c508-440e-b9d8-e20a93aec573" />
 <img width="482" height="277" alt="image" src="https://github.com/user-attachments/assets/75c44eb5-c569-4cdc-86a1-cd2835ccdd4c" />
@@ -40,6 +45,8 @@ A basic simulation that simulates particles that push/pull of particles of other
 
 
 ### A 2D platformer made in Godot (unfinished)
+https://github.com/Kennro03/yauags-doom
+
 <img width="1153" height="651" alt="image" src="https://github.com/user-attachments/assets/3c6590d1-5ec7-47c4-b9f6-9157db74316f" />
 
 > it has a player, movement, an I-frame ability, a couple ennemies and obstacles, but I still haven't made the different levels/bosses
